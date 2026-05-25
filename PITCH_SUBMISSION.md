@@ -96,8 +96,13 @@ The "never" list is the strongest signal of what I actually took from the brief.
 
 **For Money Means (does it work as a business?):**
 
-- **Conversion to the Pro tier**, per the aida.finance pricing model.
-- **The advice-gap proof point**: percentage of users with portfolios under £40k who reach a personalised next step. This is the metric that proves Money Means is serving the people the industry has structurally locked out. It is the advice gap closing, measured in a single number, and it's the one I'd put on the wall.
+Two metrics matter most, and they're paired. One says we're succeeding at the mission. One says the business can afford to.
+
+**Cost-to-serve per completed session.** The brief opens with the average UK adviser breaking even at a £180,000 portfolio, while the Amaras Money Means serves sit on £2-40k. That gap is the whole company. It only closes if Aida's cost-to-serve is roughly two orders of magnitude below the human benchmark. I'd track this as cost per *completed* session rather than per call, because an incomplete session costs the same and produces no value: activation and unit economics turn out to be the same problem viewed two ways.
+
+**The advice-gap proof point.** Percentage of users with portfolios under £40k who reach a personalised next step. This is the metric that proves Money Means is serving the people the industry has structurally locked out. It is the advice gap closing, measured in a single number, and it's the one I'd put on the wall.
+
+Below those: conversion to the Pro tier, per the aida.finance pricing model.
 
 If I had to be accountable to one composite metric, it would be intent-to-act multiplied by 7-day return. Both have to be true. One without the other means we're either entertaining or unmemorable, and neither is what Amara needs.
 
